@@ -4,6 +4,35 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [5.0.3] 2026-12-17 Box Firmware Update
+
+> Requires WebUI [v5.1.0](firmware/webui_v5.1.0.zip). Back up your project before updating. Works with phone app 5.0.2.
+
+> Boxes still on 5.0.1 or earlier get the Node 26 runtime with this update (about 70 MB), as with 5.0.2.
+
+### New Features
+
+- **Fixture Battery Polling** *(Device)* — The box checks fixture batteries itself, and the Fixtures list updates live.
+- **Auto Patch on the Box** *(Device)* — Shows each Auto Patch stage on the box screen, whether started from the phone or the box, with a summary at the end.
+- **Update Progress** *(App & Device)* — Firmware updates show download and install progress, and the box restarts itself when done.
+- **Themes Chases** *(Device)* — Standalone Live Output adds Themes chases and color wrap.
+
+### Improvements
+
+- **Wi-Fi Updates** *(Device)* — More reliable network scanning, joining, and downloading.
+- **Faster, Smoother Box** *(Device)* — Less background work and about 2 seconds faster to start.
+- **Bluetooth** *(Device)* — The box advertises again if a phone connects but never talks to it.
+
+### Bug Fixes
+
+- **Full Output** *(Device)* — Now drives amber and UV; effect White is RGB white.
+- **LIVE Status** *(Device)* — LIVE is reported correctly in standalone mode.
+- **Restore & Revert** *(Device)* — Safer project restore and firmware revert.
+- **Charger After Low Battery** *(Device)* — The box starts again when plugged in after a low-battery shutdown.
+- **"Restarting..."** *(Device)* — Stays on screen through the reboot.
+
+---
+
 ## [5.0.2] 2026-11-02 Box Firmware Update
 
 > Requires WebUI [v5.1.0](firmware/webui_v5.1.0.zip). Back up your project before updating.

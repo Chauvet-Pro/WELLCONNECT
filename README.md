@@ -21,7 +21,7 @@ The WebUI is required to upload firmware updates to your box.
 
 ## 📖 Useful Guides
 - **[What's New in 5.0](Whats_New_5.0.md)**: Auto Patch, fixture batteries, groups and scenes, with screenshots.
-- **[Manual Update to 5.0.3 (WebUI)](Update_to_5.0.3.md)**: Update a box from any older firmware using a computer and the WebUI.
+- **[Manual Update to 5.0.4 (WebUI)](Update_to_5.0.4.md)**: Update a box from any older firmware using a computer and the WebUI.
 - **["GitHub could not fetch" Fix](GitHubIssue.md)**: How to resolve the "GitHub could not fetch" firmware update error.
 - **[Upgrade Guide (1.8.0 to 3.2)](1.8.0_to_3.2_upgrade.md)**: Detailed steps for major version upgrades.
 - **[Tester's Guide](Testers.md)**: Information for the testing team.
@@ -36,8 +36,8 @@ Recommended for most users.
 
 | Phone App Version | Box Version | Box Download Link                                                                       |
 |:------------------|:------------|:----------------------------------------------------------------------------------------|
-| **5.0.2**         | **5.0.3**   | [well_connect_firmware_v5.0_latest.zip](firmware/well_connect_firmware_v5.0_latest.zip) |
-| Manual update     | **5.0.3**   | [Update with the WebUI (guide)](Update_to_5.0.3.md)                                     |
+| **5.0.2**         | **5.0.4**   | [well_connect_firmware_v5.0_latest.zip](firmware/well_connect_firmware_v5.0_latest.zip) |
+| Manual update     | **5.0.4**   | [Update with the WebUI (guide)](Update_to_5.0.4.md)                                     |
 | Change log for    | **5.0.##**  | [CHANGELOG.md](CHANGELOG.md)                                                            |
 
 ### Legacy Versions

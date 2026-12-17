@@ -4,7 +4,7 @@ The CONNECT FX app 5.0 adds **Auto Patch** (RDM setup by the box), **fixture bat
 
 ## 1. Before you start
 
-App 5.0 needs box firmware **5.0**. The app prompts you to update when you connect. To update by hand, see [Manual Update to 5.0.3](Update_to_5.0.3.md).
+App 5.0 needs box firmware **5.0**. The app prompts you to update when you connect. To update by hand, see [Manual Update to 5.0.4](Update_to_5.0.4.md).
 
 ## 2. Connect to your box
 

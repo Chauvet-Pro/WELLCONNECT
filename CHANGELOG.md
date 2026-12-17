@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [5.0.4] 2026-12-17 Box Firmware Update
+
+> Replaces 5.0.3. Requires WebUI [v5.1.0](firmware/webui_v5.1.0.zip). Back up your project before updating. Works with phone app 5.0.2.
+
+### Fixes
+
+- **Always Starts at Power-On** *(Device)* — The box makes sure its app is set to start every time it powers on, so it can't come up with a dark screen and no Bluetooth.
+- **Safe Power-Off** *(Device)* — Turning the box off with the power button now saves recent changes (settings, scenes, updates) first, so nothing is lost.
+
+---
+
 ## [5.0.3] 2026-12-17 Box Firmware Update
 
 > Requires WebUI [v5.1.0](firmware/webui_v5.1.0.zip). Back up your project before updating. Works with phone app 5.0.2.

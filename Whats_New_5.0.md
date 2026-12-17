@@ -1,6 +1,6 @@
 # What's New in 5.0
 
-The CONNECT FX app 5.0 adds **Auto Patch**, fixture battery info, groups, layouts and scenes for your WELL CONNECT box.
+The CONNECT FX app 5.0 adds **Auto Patch** (RDM setup by the box), **fixture battery info**, and backups that keep your RDM patching. This guide walks through them, then through setting up groups, layouts and scenes for your WELL CONNECT box.
 
 ## 1. Before you start
 

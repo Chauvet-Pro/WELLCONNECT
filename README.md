@@ -20,6 +20,7 @@ The WebUI is required to upload firmware updates to your box.
 ---
 
 ## 📖 Useful Guides
+- **[What's New in 5.0](Whats_New_5.0.md)**: Auto Patch, fixture batteries, groups and scenes, with screenshots.
 - **[Manual Update to 5.0.3 (WebUI)](Update_to_5.0.3.md)**: Update a box from any older firmware using a computer and the WebUI.
 - **["GitHub could not fetch" Fix](GitHubIssue.md)**: How to resolve the "GitHub could not fetch" firmware update error.
 - **[Upgrade Guide (1.8.0 to 3.2)](1.8.0_to_3.2_upgrade.md)**: Detailed steps for major version upgrades.

@@ -45,9 +45,15 @@ Do the two stages in order. **Do not disconnect power while an upload is in prog
 
 1. **Power on** the box and wait for the home screen.
 2. In a web browser, go to **`http://192.168.2.1`**.
-3. Click **Upgrade** in the menu to open the **Firmware Manager**.
+3. Click **Upgrade** to open the **Firmware Manager**.
+
+   ![WebUI home page with the Upgrade button](images/update_5.0.3/webui_home.png)
+
 4. Click **Choose File** and select `webui_v5.1.0.zip`.
 5. Click **Upgrade** and wait for **"Upgrade successful! Please restart the Connect box"**.
+
+   ![Upgrade successful message](images/update_5.0.3/webui_upgrade_successful.png)
+
 6. **Power-cycle** the box.
 
 > If the WebUI is already 5.1.0, the upload reports that there is no update. That's fine; go on to Stage 2.
@@ -55,7 +61,10 @@ Do the two stages in order. **Do not disconnect power while an upload is in prog
 ### Stage 2: Update the Box Firmware to 5.0.3
 
 1. Wait for the box to finish starting, then go to **`http://192.168.2.1`** again and open **Upgrade**.
-2. Click **Choose File** and select `well_connect_firmware_v5.0.3.zip`.
+2. Click **Choose File** and select `well_connect_firmware_v5.0.3.zip`. The button shows the file name.
+
+   ![Firmware Manager with the 5.0.3 firmware file chosen](images/update_5.0.3/webui_file_chosen.png)
+
 3. Click **Upgrade**. The upload is about 70 MB, so the progress bar takes a little while. Then the box installs it (about 1 minute).
 4. Wait for **"Upgrade successful! Please restart the Connect box"**.
 5. **Power-cycle** the box.

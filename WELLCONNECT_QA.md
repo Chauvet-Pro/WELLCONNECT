@@ -172,7 +172,7 @@ This will test the Bluetooth connectivity/packet loss.
 5.	Click “Start 5s Packet Test” after 10 to 20 seconds, the results will pop up. If you 
 are within one to two meters of the Box, you should get 0% loss
 
-## Test Set 9: ArtNet to WDMX
+## Test Set 10: ArtNet to WDMX
 #### Overview / Objective
 Test if the ArtNet in to WDMX out is working. 
 1. Link one or more fixtures to the Box using WDMX
@@ -183,3 +183,56 @@ Test if the ArtNet in to WDMX out is working.
 3. Navigate to the `"IP Address"` menu and press `<Enter>`
 4. Navigate to the `"Edit"` menu and press `<Enter>`
 5. Navigate to the IP segment you want to change and press `<Enter>`
+
+## Test Set 11: Firmware 5.0.4 Release Checks
+#### Overview / Objective
+Check the box firmware **5.0.4** release with phone app **5.0.2**: the update itself, starting at power-on, safe power-off, Auto Patch, fixture batteries and project backups. You will need the box, a phone with the CONNECT FX app 5.0.2, and at least three linked WELL fixtures that support RDM.
+
+Answer each question **Yes / No**. Any **No** is a failure: note the step, what you saw, and download the debug logs (WebUI `Upgrade` page > `Download Debug Logs`).
+
+### 11.1 Update to 5.0.4 (WebUI)
+1. Update the box with the WebUI, as in test 8.3, using `well_connect_firmware_v5.0.4.zip`.
+2. After "Upgrade successful!", **wait 1 minute**, then power cycle the box.
+   - Did the box start and show the main screen within about 2 minutes? *(The first start after the update can take longer on boxes older than 5.0.2.)*
+3. Using the rotary encoder, navigate to `Settings` > `Firmware Version`.
+   - Does it show **5.0.4**?
+4. Connect the phone app.
+   - Does the app connect **without** asking for a box update?
+
+### 11.2 Starts at Power-On
+1. Power off the box with the `power` button and wait until the display is off.
+2. Power on the box. Do this **three times**.
+   - Did the main screen appear every time?
+   - Could the phone app connect every time?
+
+### 11.3 Safe Power-Off
+1. In the phone app, save a new scene (`Live` > a layout > `+ Scene`), and name it `QA Power`.
+2. Within **10 seconds**, power off the box with the `power` button.
+3. Power on the box and connect the phone app.
+   - Is the `QA Power` scene still in the `Scenes` tab?
+   - Do the box's settings (for example its name and PIN) still match what they were before?
+
+### 11.4 Auto Patch
+1. Make sure the fixtures are linked to the box and powered on.
+2. In the phone app, go to `Fixtures` > `Fixture Setup` > `Auto Patch`.
+   - Did the app show each stage (Finding fixtures, Reading fixtures, Reading fixture info, Setting modes and addresses, Reading battery)?
+   - Did the box screen show the Auto Patch stages too?
+   - Does "Auto Patch Complete" show the number and models of the fixtures you have, with all of them patched?
+3. Go to `Fixtures` > `List`.
+   - Is every fixture listed by number, with an RDM tag and a battery icon?
+   - Do the fixtures respond to the app at their new DMX addresses?
+4. Power off one fixture and run `Auto Patch (retry)`.
+   - Does it now find one fixture fewer, and explain that missing fixtures must be linked and in range?
+
+### 11.5 Fixture Batteries
+1. In the phone app, go to `Scenes` > `Battery Info`.
+   - Is every fixture listed with its number, model, DMX address and a battery level?
+2. Press and hold one fixture in the list.
+   - Did that fixture flash?
+3. Leave the list open for 2 minutes while one fixture charges or runs on battery.
+   - Did its battery level update on its own?
+
+### 11.6 Project Backup Keeps RDM Patching
+1. After 11.4, export the project from the phone app.
+2. Import the same project back.
+   - Are the fixtures still paired to the same numbers, without running Auto Patch again?

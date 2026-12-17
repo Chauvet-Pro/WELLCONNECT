@@ -46,6 +46,7 @@ Recommended for most users.
 | Phone App Version | Box Version | Box Download Link                                                                       |
 |:------------------|:------------|:----------------------------------------------------------------------------------------|
 | **5.0.2**         | **5.0.3**   | [well_connect_firmware_v5.0_latest.zip](firmware/well_connect_firmware_v5.0_latest.zip) |
+| Manual update     | **5.0.3**   | [Update with the WebUI (guide)](Update_to_5.0.3.md)                                     |
 | Change log for    | **5.0.##**  | [CHANGELOG.md](CHANGELOG.md)                                                            |
 
 ### Legacy Versions
